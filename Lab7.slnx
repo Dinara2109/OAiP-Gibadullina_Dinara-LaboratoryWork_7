@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DrawingApp/DrawingApp.csproj" />
+  <Project Path="FigureLibrary/FigureLibrary.csproj" />
+</Solution>

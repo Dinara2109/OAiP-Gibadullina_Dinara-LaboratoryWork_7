@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\shapecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\shapecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\figure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\figure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\polygon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\polygon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\figurelibrary\\figurelibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DCD030FC-D8A6-1820-867B-487E157B785A}|FigureLibrary\\FigureLibrary.csproj|solutionrelative:figurelibrary\\figurelibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3FB5632-19E1-5C84-7035-C5E8F3024B7B}|DrawingApp\\DrawingApp.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\drawingapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3FB5632-19E1-5C84-7035-C5E8F3024B7B}|DrawingApp\\DrawingApp.csproj|solutionrelative:drawingapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3FB5632-19E1-5C84-7035-C5E8F3024B7B}|DrawingApp\\DrawingApp.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\drawingapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B3FB5632-19E1-5C84-7035-C5E8F3024B7B}|DrawingApp\\DrawingApp.csproj|solutionrelative:drawingapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3FB5632-19E1-5C84-7035-C5E8F3024B7B}|DrawingApp\\DrawingApp.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba7_gibadullina4233\\lab7\\drawingapp\\drawingapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B3FB5632-19E1-5C84-7035-C5E8F3024B7B}|DrawingApp\\DrawingApp.csproj|solutionrelative:drawingapp\\drawingapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FigureLibrary",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\FigureLibrary.csproj",
+              "RelativeDocumentMoniker": "FigureLibrary\\FigureLibrary.csproj",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\FigureLibrary.csproj",
+              "RelativeToolTip": "FigureLibrary\\FigureLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-25T09:01:49.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DrawingApp",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\DrawingApp\\DrawingApp.csproj",
+              "RelativeDocumentMoniker": "DrawingApp\\DrawingApp.csproj",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\DrawingApp\\DrawingApp.csproj",
+              "RelativeToolTip": "DrawingApp\\DrawingApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-25T09:00:00.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Polygon.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Polygon.cs",
+              "RelativeDocumentMoniker": "FigureLibrary\\Polygon.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Polygon.cs",
+              "RelativeToolTip": "FigureLibrary\\Polygon.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T21:53:11.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\DrawingApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DrawingApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\DrawingApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DrawingApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:14:08.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Circle.cs",
+              "RelativeDocumentMoniker": "FigureLibrary\\Circle.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Circle.cs",
+              "RelativeToolTip": "FigureLibrary\\Circle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:16:59.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShapeContainer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\ShapeContainer.cs",
+              "RelativeDocumentMoniker": "FigureLibrary\\ShapeContainer.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\ShapeContainer.cs",
+              "RelativeToolTip": "FigureLibrary\\ShapeContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:18:27.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Init.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Init.cs",
+              "RelativeDocumentMoniker": "FigureLibrary\\Init.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Init.cs",
+              "RelativeToolTip": "FigureLibrary\\Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:15:05.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ellipse.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Ellipse.cs",
+              "RelativeDocumentMoniker": "FigureLibrary\\Ellipse.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Ellipse.cs",
+              "RelativeToolTip": "FigureLibrary\\Ellipse.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:37:44.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Figure.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Figure.cs",
+              "RelativeDocumentMoniker": "FigureLibrary\\Figure.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Figure.cs",
+              "RelativeToolTip": "FigureLibrary\\Figure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:15:46.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "House.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\House.cs",
+              "RelativeDocumentMoniker": "FigureLibrary\\House.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\House.cs",
+              "RelativeToolTip": "FigureLibrary\\House.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAYwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:17:42.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Rectangle.cs",
+              "RelativeDocumentMoniker": "FigureLibrary\\Rectangle.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Rectangle.cs",
+              "RelativeToolTip": "FigureLibrary\\Rectangle.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:16:06.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Square.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Square.cs",
+              "RelativeDocumentMoniker": "FigureLibrary\\Square.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Square.cs",
+              "RelativeToolTip": "FigureLibrary\\Square.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:16:39.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Triangle.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Triangle.cs",
+              "RelativeDocumentMoniker": "FigureLibrary\\Triangle.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\FigureLibrary\\Triangle.cs",
+              "RelativeToolTip": "FigureLibrary\\Triangle.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:17:19.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\DrawingApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DrawingApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba7_gibadullina4233\\Lab7\\DrawingApp\\MainWindow.xaml",
+              "RelativeToolTip": "DrawingApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-09T23:14:08.837Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

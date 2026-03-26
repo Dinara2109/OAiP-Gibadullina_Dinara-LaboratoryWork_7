@@ -1,0 +1,12 @@
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\obj\Debug\net8.0-windows\FigureLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\obj\Debug\net8.0-windows\FigureLibrary.AssemblyInfoInputs.cache
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\obj\Debug\net8.0-windows\FigureLibrary.AssemblyInfo.cs
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\obj\Debug\net8.0-windows\FigureLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\obj\Debug\net8.0-windows\FigureLibrary.sourcelink.json
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\bin\Debug\net8.0-windows\FigureLibrary.deps.json
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\bin\Debug\net8.0-windows\FigureLibrary.dll
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\bin\Debug\net8.0-windows\FigureLibrary.pdb
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\obj\Debug\net8.0-windows\FigureLibrary.dll
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\obj\Debug\net8.0-windows\refint\FigureLibrary.dll
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\obj\Debug\net8.0-windows\FigureLibrary.pdb
+C:\Users\Динара\OneDrive\Desktop\laba7_gibadullina4233\Lab7\FigureLibrary\obj\Debug\net8.0-windows\ref\FigureLibrary.dll
